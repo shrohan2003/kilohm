@@ -1,0 +1,35 @@
+{
+  "name": "kilohm",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Demo electronics store: Vue, TypeScript, to-scale comparison and a price chart you can shop from",
+  "author": "Shanjidul Hasan Rohan",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "vue-tsc --noEmit",
+    "test": "vitest run",
+    "build": "vite build && vite build --ssr src/entry-server.ts --outDir .ssr && node scripts/prerender.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/user-event": "^14.6.15",
+    "@testing-library/vue": "^8.1.0",
+    "@types/node": "^26.6.12",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "jsdom": "^31.3.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.4"
+  }
+}
