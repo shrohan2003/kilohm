@@ -154,19 +154,19 @@ const short = (p: Product) => columns.slice(1).flatMap((c) => cell(p, c)?.text ?
 .bar h1 { font-size: clamp(1.8rem, 3vw, 2.6rem); }
 .sort { display: none; align-items: center; gap: 8px; }
 .view { display: flex; margin-left: auto; }
-.view button { min-height: 44px; padding: 0 16px; border: 2px solid var(--ink); background: #fff; font-weight: 600; }
+.view button { min-height: 44px; padding: 0 16px; border: 2px solid var(--ink); background: var(--paper); font-weight: 600; }
 .view button + button { border-left: 0; }
-.view [aria-pressed='true'] { background: var(--ink); color: #fff; }
+.view [aria-pressed='true'] { background: var(--fill); color: var(--on-fill); }
 
 table { width: 100%; border-collapse: collapse; }
-thead th { position: sticky; top: var(--header); z-index: 3; padding: 0; background: #fff; box-shadow: inset 0 -2px var(--ink); text-align: left; }
+thead th { position: sticky; top: var(--header); z-index: 3; padding: 0; background: var(--paper); box-shadow: inset 0 -2px var(--ink); text-align: left; }
 thead button { display: inline-flex; align-items: center; gap: 6px; width: 100%; min-height: 48px; padding: 0 10px 0 0; border: 0; background: none; font-weight: 600; font-size: 0.94rem; text-align: left; white-space: nowrap; }
-thead button::after { content: ''; border: 5px solid transparent; border-top-color: #9fb0b9; transform: translateY(3px); }
+thead button::after { content: ''; border: 5px solid transparent; border-top-color: var(--dash); transform: translateY(3px); }
 [aria-sort='ascending'] button::after { border-top-color: transparent; border-bottom-color: var(--ink); transform: translateY(-3px); }
 [aria-sort='descending'] button::after { border-top-color: var(--ink); }
 thead button:hover { text-decoration: underline; }
 tbody tr { border-bottom: 1px solid var(--line); }
-tbody tr:hover { background: #f2f8fb; }
+tbody tr:hover { background: var(--hover); }
 tbody th { padding: 12px 18px 12px 0; text-align: left; font-weight: 600; }
 tbody th a { display: block; text-decoration: none; font-size: 1.06rem; }
 tbody th a:hover { text-decoration: underline; }

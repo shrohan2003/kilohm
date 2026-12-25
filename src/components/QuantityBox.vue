@@ -12,9 +12,9 @@ const quantity = defineModel<number>({ required: true })
 </template>
 
 <style scoped>
-.box { display: inline-flex; align-items: center; border: 2px solid var(--ink); background: #fff; }
+.box { display: inline-flex; align-items: center; border: 2px solid var(--ink); background: var(--field); }
 button { width: 44px; height: 44px; border: 0; background: none; font-size: 1.3rem; }
-button:hover:not(:disabled) { background: var(--blue); }
-button:disabled { color: #8a979e; cursor: not-allowed; }
+button:hover:not(:disabled) { background: var(--blue); color: var(--dark); }
+button:disabled { color: var(--dash); cursor: not-allowed; }
 output { min-width: 34px; text-align: center; font-weight: 600; }
 </style>

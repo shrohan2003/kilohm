@@ -76,5 +76,7 @@ const PLACES = ['First band', 'Second band', 'Third band']
   .resistor { gap: 48px; padding: 0 16px; }
   .ring select { width: 102px; margin: 0 -24px; }
 }
-@media (max-width: 960px) { .code ol { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 345px) { .resistor { gap: 30px; padding: 0 6px; } .ring { width: 48px; } .ring select { width: 88px; margin: 0 -20px; font-size: 0.86rem; } }
+@media (max-width: 960px) { .code ol { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 14px; } }
+@media (max-width: 345px) { .code ol { grid-template-columns: minmax(0, 1fr); } }
 </style>

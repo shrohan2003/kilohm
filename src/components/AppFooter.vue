@@ -16,7 +16,7 @@ import { PORTFOLIO } from '../data/site'
 </template>
 
 <style scoped>
-footer { display: grid; grid-template-columns: 1fr 1fr auto; gap: 24px 48px; padding: 40px var(--gutter) 56px; background: var(--ink); color: #dfe9ee; font-size: 0.95rem; }
+footer { display: grid; grid-template-columns: 1fr 1fr auto; gap: 24px 48px; padding: 40px var(--gutter) 56px; background: var(--footer); color: #dfe9ee; font-size: 0.95rem; }
 nav { display: flex; flex-wrap: wrap; gap: 0 26px; align-content: start; }
 nav a { min-height: 44px; }
 p { max-width: 46ch; }

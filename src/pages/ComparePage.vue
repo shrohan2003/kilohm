@@ -116,12 +116,12 @@ thead th, thead td { border-bottom: 2px solid var(--ink); vertical-align: bottom
 thead a { display: block; margin-top: 6px; font-size: 1.15rem; line-height: 1.2; }
 thead .link { font-weight: 400; }
 tbody th { font-weight: 600; }
-.best .num { padding: 3px 8px; margin-left: -8px; background: var(--blue); font-weight: 700; }
+.best .num { padding: 3px 8px; margin-left: -8px; background: var(--blue); color: var(--dark); font-weight: 700; }
 .none { color: var(--soft); }
 .gone { color: var(--bad); }
 @media (max-width: 760px) {
   .start ul { grid-template-columns: 1fr; }
   thead td, tbody th { width: 104px; }
-  tbody th { position: sticky; left: 0; background: #fff; }
+  tbody th { position: sticky; left: 0; background: var(--paper); }
 }
 </style>

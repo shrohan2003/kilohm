@@ -85,4 +85,14 @@ describe('store', () => {
     await user.click(screen.getByRole('button', { name: 'Continue browsing' }))
     expect(await screen.findByRole('heading', { name: 'All parts' })).toBeInTheDocument()
   })
+
+  it('starts at night and remembers day mode', async () => {
+    document.documentElement.dataset.mode = 'night'
+    const user = await open('/')
+    await user.click(screen.getByRole('button', { name: 'Switch to day mode' }))
+    expect(document.documentElement.dataset.mode).toBe('day')
+    expect(localStorage.getItem('kilohm-mode')).toBe('day')
+    await user.click(screen.getByRole('button', { name: 'Switch to night mode' }))
+    expect(document.documentElement.dataset.mode).toBe('night')
+  })
 })

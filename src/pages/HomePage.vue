@@ -66,8 +66,8 @@ legend { float: left; margin-right: 12px; padding: 0; }
 .top input { position: absolute; opacity: 0; }
 .top label span { display: flex; align-items: center; min-height: 44px; padding: 0 16px; border: 2px solid var(--ink); font-weight: 600; }
 .top label + label span { border-left: 0; }
-.top input:checked + span { background: var(--ink); color: #fff; }
-.top input:focus-visible + span { outline: 3px solid #1f5fd0; outline-offset: 2px; }
+.top input:checked + span { background: var(--fill); color: var(--on-fill); }
+.top input:focus-visible + span { outline: 3px solid var(--focus); outline-offset: 2px; }
 
 .scale { display: grid; grid-template-columns: minmax(280px, 1fr) 2.300fr; align-items: center; gap: clamp(28px, 5vw, 80px); padding: clamp(56px, 8vw, 120px) 0 clamp(56px, 8vw, 120px) var(--gutter); }
 .scale p { max-width: 38ch; margin: 14px 0 24px; color: var(--soft); }

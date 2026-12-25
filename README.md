@@ -21,6 +21,7 @@ Kilohm is a concept project and an invented store. Checkout works from start to 
 - **Variants** that change the photo and the price.
 - **Bag that notices what is missing.** A wireless charger needs a wall charger, so the bag offers one.
 - **Part numbers in resistor colours.** Searching for `red red black` finds part 220.
+- **Night mode** is the default, with a day mode one click away in the header. Dark products get a thin rim of light, so a black speaker still reads on a dark page. The choice is saved and applied before the page is drawn.
 
 ## Main decisions
 

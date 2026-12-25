@@ -126,7 +126,7 @@ function add() {
 .stage :deep(figure) { max-width: 940px; margin: 0 auto; }
 .stage :deep(figcaption) { background-color: transparent; }
 .thumbs { position: absolute; top: 20px; left: var(--gutter); display: grid; gap: 8px; }
-.thumbs button { display: grid; place-items: center; width: 68px; height: 68px; border: 2px solid transparent; background: #fff; }
+.thumbs button { display: grid; place-items: center; width: 68px; height: 68px; border: 2px solid transparent; background: var(--field); }
 .thumbs [aria-pressed='true'] { border-color: var(--ink); }
 .thumbs img { width: 54px; height: 54px; object-fit: contain; }
 .buy { padding: clamp(24px, 3.4vw, 52px) var(--gutter) 48px clamp(20px, 3.4vw, 56px); }
@@ -137,7 +137,7 @@ h1 { margin: 10px 0 12px; font-size: clamp(2rem, 3.6vw, 3.2rem); }
 .variants legend { padding: 0 0 8px; font-weight: 600; }
 .variants legend + label { border-top: 1px solid var(--line); }
 .variants label { display: grid; grid-template-columns: 22px 52px 1fr auto; align-items: center; gap: 12px; min-height: 60px; padding: 4px 10px 4px 0; border-bottom: 1px solid var(--line); cursor: pointer; }
-.variants label:hover { background: #f2f8fb; }
+.variants label:hover { background: var(--hover); }
 .variants label:has(:checked) { background: var(--body); box-shadow: -10px 0 0 var(--body); }
 .variants img { width: 52px; height: 48px; object-fit: contain; }
 .variants small { margin-left: 10px; color: var(--bad); font-size: 0.9rem; }
@@ -154,7 +154,7 @@ h1 { margin: 10px 0 12px; font-size: clamp(2rem, 3.6vw, 3.2rem); }
 .measured div { display: grid; grid-template-columns: 140px 150px 1fr; align-items: center; gap: 0 18px; padding: 15px 0; border-bottom: 1px solid var(--line); }
 dt { font-weight: 600; }
 .line { position: relative; height: 22px; border-bottom: 2px solid var(--ink); }
-.line i, .line b { position: absolute; bottom: 0; width: 1px; height: 9px; background: #7d929d; }
+.line i, .line b { position: absolute; bottom: 0; width: 1px; height: 9px; background: var(--dash); }
 .line b { width: 10px; height: 20px; margin-left: -5px; background: var(--blue); border: 2px solid var(--ink); border-bottom: 0; }
 .standing { grid-column: 3; padding-top: 4px; color: var(--soft); font-size: 0.92rem; }
 .plain div { display: grid; grid-template-columns: 130px 1fr; gap: 18px; padding: 13px 0; border-bottom: 1px solid var(--line); }

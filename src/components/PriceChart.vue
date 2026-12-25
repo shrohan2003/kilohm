@@ -57,9 +57,9 @@ const place = (i: (typeof items.value)[number]) => ({ '--wx': i.w.px, '--wy': i.
 .plot { position: relative; height: clamp(470px, calc(100svh - var(--header) - 190px), 860px); border-left: 2px solid var(--ink); border-bottom: 2px solid var(--ink); }
 .tall { display: none !important; }
 .tick { position: absolute; font-size: 0.84rem; color: var(--soft); white-space: nowrap; pointer-events: none; }
-.tick--x { bottom: 0; height: 100%; border-left: 1px solid #b9d0dc; }
+.tick--x { bottom: 0; height: 100%; border-left: 1px solid var(--grid); }
 .tick--x.wide { display: flex; align-items: flex-end; line-height: 1; }
-.tick--y { left: 0; width: 100%; border-top: 1px solid #b9d0dc; }
+.tick--y { left: 0; width: 100%; border-top: 1px solid var(--grid); }
 svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 path { stroke: var(--ink); stroke-width: 1px; vector-effect: non-scaling-stroke; opacity: 0.45; }
 li { position: absolute; left: calc(var(--wx) * 1%); bottom: calc(var(--wy) * 1%); width: 6.9%; height: 15.5%; transform: translate(-50%, 50%); transition: left 0.5s cubic-bezier(0.3, 0.9, 0.3, 1), bottom 0.5s cubic-bezier(0.3, 0.9, 0.3, 1); }
@@ -67,7 +67,7 @@ li a { position: relative; display: block; width: 100%; height: 100%; }
 li img { width: 100%; height: 100%; object-fit: contain; transition: transform 0.18s ease-out; }
 li:hover, li:focus-within { z-index: 5; }
 li a:hover img, li a:focus-visible img { transform: scale(1.18); }
-.tag { position: absolute; left: 50%; bottom: calc(100% + 8px); display: none; padding: 7px 12px; background: var(--ink); color: #fff; font-size: 0.92rem; line-height: 1.35; white-space: nowrap; transform: translateX(-50%); pointer-events: none; }
+.tag { position: absolute; left: 50%; bottom: calc(100% + 8px); display: none; padding: 7px 12px; background: var(--fill); color: var(--on-fill); font-size: 0.92rem; line-height: 1.35; white-space: nowrap; transform: translateX(-50%); pointer-events: none; }
 .tag b, .tag .num { display: block; }
 li a:hover .tag, li a:focus-visible .tag { display: block; }
 .dot { position: absolute; left: calc(var(--wx) * 1%); bottom: calc(var(--wy) * 1%); width: 7px; height: 7px; border-radius: 50%; background: var(--ink); transform: translate(-50%, 50%); pointer-events: none; }

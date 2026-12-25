@@ -90,7 +90,7 @@ legend + * { clear: both; }
 form .button { min-width: 260px; margin-top: 30px; }
 section { position: sticky; top: calc(var(--header) + 24px); align-self: start; padding: 26px; background: var(--body); }
 ul { margin: 14px 0 10px; }
-li { display: grid; grid-template-columns: 40px 1fr auto; gap: 8px; padding: 9px 0; border-bottom: 1px solid #b9d0dc; }
+li { display: grid; grid-template-columns: 40px 1fr auto; gap: 8px; padding: 9px 0; border-bottom: 1px solid var(--grid); }
 small { display: block; color: var(--soft); font-size: 0.92rem; }
 @media (max-width: 960px) { .checkout { grid-template-columns: minmax(0, 1fr); } section { position: static; } }
 @media (max-width: 560px) { .pair { grid-template-columns: 1fr; } .option { grid-template-columns: 20px 1fr auto; } .option span:not(.num) { grid-column: 2; grid-row: 2; } .option .num { grid-column: 3; grid-row: 1; } .option { padding: 10px 0; } form .button { width: 100%; } }

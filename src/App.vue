@@ -3,12 +3,14 @@ import { onMounted } from 'vue'
 import AppFooter from './components/AppFooter.vue'
 import AppHeader from './components/AppHeader.vue'
 import CompareTray from './components/CompareTray.vue'
+import { readMode } from './lib/mode'
 import { loadPersisted } from './lib/persisted'
 import { takeover } from './lib/urlState'
 
 onMounted(() => {
   takeover.done = true
   loadPersisted()
+  readMode()
 })
 </script>
 

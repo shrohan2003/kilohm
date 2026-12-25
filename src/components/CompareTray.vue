@@ -26,13 +26,13 @@ const shown = computed(() => items.value.length > 0 && !['/compare', '/checkout'
 </template>
 
 <style scoped>
-.tray { position: sticky; bottom: 0; z-index: 15; display: flex; align-items: center; justify-content: flex-end; gap: 18px; padding: 10px var(--gutter); border-top: 2px solid var(--ink); background: #fff; animation: up 0.2s ease-out; }
+.tray { position: sticky; bottom: 0; z-index: 15; display: flex; align-items: center; justify-content: flex-end; gap: 18px; padding: 10px var(--gutter); border-top: 2px solid var(--ink); background: var(--paper); animation: up 0.2s ease-out; }
 @keyframes up { from { transform: translateY(100%); } }
 ul { display: flex; gap: 8px; }
 button, .free { position: relative; display: grid; place-items: center; width: 54px; height: 54px; padding: 4px; border: 0; background: var(--body); }
-.free { border: 1px dashed #7d929d; background: none; }
+.free { border: 1px dashed var(--dash); background: none; }
 img { width: 44px; height: 44px; object-fit: contain; }
-button span { position: absolute; top: 0; right: 0; width: 18px; height: 18px; background: var(--ink); color: #fff; font-size: 0.9rem; line-height: 17px; }
+button span { position: absolute; top: 0; right: 0; width: 18px; height: 18px; background: var(--fill); color: var(--on-fill); font-size: 0.9rem; line-height: 17px; }
 p { min-width: 118px; font-weight: 600; }
 @media (max-width: 480px) { .tray { gap: 10px; justify-content: space-between; } button, .free { width: 48px; height: 48px; } .button { padding: 8px 14px; } p { min-width: 0; } }
 </style>

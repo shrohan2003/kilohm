@@ -46,7 +46,7 @@ figure { background: var(--body); }
 .stage { position: relative; }
 .stage img { position: absolute; bottom: 0; height: auto; animation: settle 0.35s ease-out; }
 @keyframes settle { from { opacity: 0; } }
-figcaption { position: relative; height: 40px; overflow: hidden; border-top: 2px solid var(--ink); background: repeating-linear-gradient(90deg, var(--ink) 0 1px, transparent 1px 10%) 0 0 / calc(var(--fine) * 10) 9px repeat-x #fff; }
+figcaption { position: relative; height: 40px; overflow: hidden; border-top: 2px solid var(--ink); background: repeating-linear-gradient(90deg, var(--ink) 0 1px, transparent 1px 10%) 0 0 / calc(var(--fine) * 10) 9px repeat-x var(--paper); }
 figcaption .num { position: absolute; top: 0; height: 18px; padding: 12px 0 0 5px; border-left: 2px solid var(--ink); font-size: 0.8rem; line-height: 1; white-space: nowrap; }
 @media (max-width: 560px) { .late { font-size: 0 !important; } }
 </style>

@@ -18,3 +18,7 @@ const srcset = computed(() => {
 <template>
   <img :src="`/p/${picture}-560.avif`" :srcset="srcset" :sizes="shown" :width="width" :height="height" :alt="alt" :loading="eager || first ? 'eager' : 'lazy'" :fetchpriority="first ? 'high' : undefined" decoding="async" />
 </template>
+
+<style scoped>
+img { filter: var(--rim); }
+</style>

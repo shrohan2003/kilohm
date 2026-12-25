@@ -22,7 +22,7 @@ watch(open, (now) => {
 </template>
 
 <style scoped>
-dialog { width: min(680px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0; border: 2px solid var(--ink); background: #fff; color: inherit; }
+dialog { width: min(680px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0; border: 2px solid var(--ink); background: var(--paper); color: inherit; }
 dialog::backdrop { background: rgb(15 22 27 / 0.55); }
 dialog[open] { animation: in 0.2s ease-out; }
 @keyframes in { from { opacity: 0; transform: translateY(10px); } }
