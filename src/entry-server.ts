@@ -11,7 +11,7 @@ export const routes = ['/', '/shop', '/compare', '/about', '/contact', '/wishlis
 const escape = (text: string) => text.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
 
 export async function render(path: string) {
-  const { app, router } = createStore(createMemoryHistory())
+  const { app, router } = createStore(createMemoryHistory(import.meta.env.BASE_URL))
   await router.push(path)
   await router.isReady()
   const { title, description, image } = pageMeta(path)

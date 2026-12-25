@@ -1,3 +1,3 @@
-export const SITE_URL = 'https://kilohm.netlify.app'
+export const SITE_URL = import.meta.env.BASE_URL === '/' ? 'https://kilohm.netlify.app' : 'https://shrohan2003.github.io/kilohm'
 export const PORTFOLIO = 'https://shanjidul-rohan.netlify.app/'
 export const PORTFOLIO_CONTACT = 'https://shanjidul-rohan.netlify.app/#contact'

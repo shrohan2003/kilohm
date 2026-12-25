@@ -2,7 +2,7 @@
 
 A demo electronics store built with Vue. The home page is a chart: every product stands at its real price and weight, and the chart is the way into the shop.
 
-**Live:** https://kilohm.netlify.app
+**Live:** https://shrohan2003.github.io/kilohm/ (also at https://kilohm.netlify.app)
 
 ![Home page](docs/home.jpg)
 
